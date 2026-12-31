@@ -1,7 +1,7 @@
 name: Pages
 
-# The page of this repository (site/), published from main to GitHub Pages. It works under any address, so a
-# domain of its own (homeassistant.basis-app.de) needs no change here. Pull requests build it in "npm run check".
+# The page of this repository (site/), published from main to GitHub Pages: https://homeassistant.basis-app.de/. The
+# domain stands in Settings → Pages; the page works under any address. Pull requests build it in "npm run check".
 on:
   push:
     branches: [main]
