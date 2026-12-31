@@ -4,7 +4,24 @@
 
 Eine Adresse für Home Assistant, die alle Apps der [basis-app](https://github.com/motom001/basis-app)-Familie mitbringt.
 
-**Stand:** gerade begonnen. Noch gibt es keine App zum Installieren.
+**Stand:** gerade begonnen. Noch gibt es keine App zum Installieren; welche als nächste kommt und was fehlt, steht auf der [Seite dieses Repositories](https://motom001.github.io/homeassistant-apps/).
+
+## Hinzufügen
+
+[![Dieses Repository zu deinem Home Assistant hinzufügen](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fmotom001%2Fhomeassistant-apps)
+
+Von Hand: **Einstellungen → Apps → App installieren → ⋮ → Repositories → Hinzufügen**, dann `https://github.com/motom001/homeassistant-apps` eintragen. Du brauchst Home Assistant OS.
+
+![Die Seite: ein Knopf, und zu jeder App, was noch fehlt](docs/screenshots/page-de.png)
+
+## Was liegt wo
+
+| Ordner            | Inhalt                                                                                  |
+| ----------------- | --------------------------------------------------------------------------------------- |
+| `repository.yaml` | Was Home Assistant über dieses Repository zeigt                                         |
+| `<app>/`          | Ein Ordner je App, siehe [Eine App in dieses Repository bringen](docs/add-an-app.de.md) |
+| `site/`           | Die Seite für Menschen, Deutsch und Englisch: `npm run site`                            |
+| `lib/`            | Die Prüfungen: `npm run check`, `npm run try`                                           |
 
 ## Regeln
 

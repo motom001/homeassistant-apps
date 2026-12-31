@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>DomusPagina</title>
+  <style>
+    .tile { fill: #7a4a1f; }
+    .ink { fill: none; stroke: #ffffff; stroke-width: 5.77; stroke-linecap: round; stroke-linejoin: round; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #a28062; }
+      .ink { stroke: #111111; }
+    }
+  </style>
+  <rect class="tile" width="64" height="64" rx="14" />
+  <path class="ink" d="M14 22.06L14 41.94L19.97 41.94C25.54 41.94 29.91 37.57 29.91 32C29.91 26.43 25.54 22.06 19.97 22.06L14 22.06M37.07 41.94L37.07 22.06L44.03 22.06C47.61 22.06 50 24.24 50 27.62C50 31.01 47.61 33.19 44.03 33.19L37.07 33.19" />
+</svg>

@@ -1,0 +1,26 @@
+name: Exclusive labels
+
+# An issue keeps one label of each group such as type and size: the one put on last.
+# GitHub blocks pull_request_target in public repositories, so pull requests use pull_request. A pull request
+# from a fork is left out: its token may not change labels.
+on:
+  issues:
+    types: [labeled]
+  pull_request:
+    types: [labeled]
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.issue.number || github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  exclusive:
+    name: Exclusive labels
+    if: github.event_name == 'issues' || github.event.pull_request.head.repo.full_name == github.repository
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    uses: motom001/basis-app/.github/workflows/labels-exclusive.yml@b0434ea1cb411a6798bfffce806247071c838923 # workflows/v2.1.0
