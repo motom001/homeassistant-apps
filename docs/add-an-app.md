@@ -42,6 +42,7 @@ init: false # when the image brings its own init (tini)
 ports:
   3000/tcp: 8090 # inside: the number people open; it must be free next to the other apps
 webui: http://[HOST]:[PORT:3000]
+watchdog: http://[HOST]:[PORT:3000]/api/status # answers 200 only once the app is ready, before that 503
 ```
 
 All keys: [Home Assistant's reference](https://developers.home-assistant.io/docs/apps/configuration). A database in `/data` needs `backup: cold`, so Home Assistant stops the app while it copies.
