@@ -1,0 +1,19 @@
+name: Ablago
+# The newest stable release, the one the image tag "stabil" points to.
+version: "0.356.0"
+slug: ablago
+description: Files letters, contracts and invoices, and speaks up when a deadline is near
+url: https://github.com/motom001/dms
+image: ghcr.io/motom001/dms-komplett
+arch:
+  - aarch64
+  - amd64
+stage: experimental
+# The image brings its own init (tini).
+init: false
+ports:
+  3000/tcp: 8091
+webui: http://[HOST]:[PORT:3000]
+# PostgreSQL runs inside: it stops cleanly, and stands still while Home Assistant copies its files.
+timeout: 60
+backup: cold
