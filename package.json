@@ -1,0 +1,24 @@
+{
+  "name": "homeassistant-apps",
+  "private": true,
+  "description": "All apps of the basis-app family for Home Assistant, from one address",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "prettier --check . && oxlint && node --test && node lib/check.mjs",
+    "try": "node lib/try.mjs",
+    "site": "node site/build.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@basis-app/tooling": "^1.0.0",
+    "@basis-app/ui": "^0.9.0",
+    "oxlint": "1.97.0",
+    "prettier": "^3.10.3"
+  }
+}

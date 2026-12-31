@@ -1,0 +1,8 @@
+# The labels of this repository. The shared groups (type, size, severity, status) come from basis-app;
+# .github/workflows/labels.yml syncs both to GitHub on every change. One label per line, in this form.
+# How it works: https://github.com/motom001/basis-app/blob/main/docs/guides/ci.md#labels
+
+# Personas: those of basis-app (https://github.com/motom001/basis-app/blob/main/docs/personas.md)
+- { name: "persona:sam", color: "1d76db", description: "Sam, the admin: runs the apps at home in Home Assistant" }
+- { name: "persona:dana", color: "1d76db", description: "Dana, the app developer: brings an app into this repository" }
+- { name: "persona:mo", color: "1d76db", description: "Mo, the maintainer: looks after this repository" }
