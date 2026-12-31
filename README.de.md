@@ -4,7 +4,7 @@
 
 Eine Adresse für Home Assistant, die alle Apps der [basis-app](https://github.com/motom001/basis-app)-Familie mitbringt.
 
-**Stand:** gerade begonnen. Noch gibt es keine App zum Installieren; welche als nächste kommt und was fehlt, steht auf der [Seite dieses Repositories](https://motom001.github.io/homeassistant-apps/).
+**Stand:** gerade begonnen. Noch gibt es keine App zum Installieren; welche als nächste kommt und was fehlt, steht auf der [Seite dieses Repositories](https://homeassistant.basis-app.de/).
 
 ## Hinzufügen
 
