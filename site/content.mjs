@@ -32,8 +32,8 @@ export const apps = [
       en: "Recognises and files letters, contracts and invoices, and speaks up when a deadline is near.",
     },
     next: {
-      de: "Kommt als erste. Vorher wird sie in einem echten Home Assistant erprobt.",
-      en: "Comes first. Before that it is tried in a real Home Assistant.",
+      de: "Ob Ablago hier als App angeboten wird, ist noch offen.",
+      en: "Whether Ablago is offered here as an app is still open.",
     },
     more: { de: "https://ablago.app/", en: "https://ablago.app/en/" },
   },
