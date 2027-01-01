@@ -6,6 +6,7 @@ const github = "https://github.com/motom001/";
 const pages = "https://motom001.github.io/";
 
 export const repository = `${github}homeassistant-apps`;
+export const support = "https://github.com/sponsors/motom001";
 /** Opens the dialog "Add repository" in the visitor's own Home Assistant, with this address filled in. */
 export const addLink = `https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=${encodeURIComponent(repository)}`;
 
@@ -116,6 +117,7 @@ export const texts = {
     foot: "Ein eigenes Projekt, nicht von Home Assistant oder der Open Home Foundation.",
     family: "Zur Basis-App-Familie",
     licence: "Lizenz: Apache-2.0",
+    support: "Projekt unterstützen",
   },
   en: {
     title: "Apps of the basis-app family for Home Assistant",
@@ -149,5 +151,6 @@ export const texts = {
     foot: "An independent project, not by Home Assistant or the Open Home Foundation.",
     family: "The basis-app family",
     licence: "Licence: Apache-2.0",
+    support: "Support the project",
   },
 };
