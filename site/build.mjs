@@ -94,7 +94,7 @@ export function page(lang, here) {
 </main>
 <footer class="ba-site-footer"><div class="ba-site-wrap">
   <p>${escape(t.foot)}</p>
-  <p><a href="https://motom001.github.io/basis-app/${lang === "de" ? "" : "en/"}">${escape(t.family)}</a></p>
+  <p class="family">${escape(t.belongs)} <a href="https://basis-app.de/${lang === "de" ? "" : "en/"}">${escape(t.family)}</a>.</p>
   <p><a href="${repository}/blob/main/LICENSE">${escape(t.licence)}</a></p>
   <p><a href="${support}">${escape(t.support)}</a></p>
 </div></footer>
