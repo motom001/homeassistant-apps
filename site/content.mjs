@@ -6,6 +6,17 @@ const github = "https://github.com/motom001/";
 const pages = "https://motom001.github.io/";
 
 export const repository = `${github}homeassistant-apps`;
+/** Legal notice and privacy policy hold for every page under basis-app.de, so they lie in one place. */
+export const legal = {
+  notice: {
+    de: "https://basis-app.de/impressum.html",
+    en: "https://basis-app.de/en/legal-notice.html",
+  },
+  privacy: {
+    de: "https://basis-app.de/datenschutz.html",
+    en: "https://basis-app.de/en/privacy.html",
+  },
+};
 export const support = "https://github.com/sponsors/motom001";
 /** Opens the dialog "Add repository" in the visitor's own Home Assistant, with this address filled in. */
 export const addLink = `https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=${encodeURIComponent(repository)}`;
@@ -115,6 +126,8 @@ export const texts = {
       "Ein Gerät mit 64 Bit, etwa Home Assistant Green, Raspberry Pi 4 oder 5 oder ein Mini-PC.",
     ],
     foot: "Ein eigenes Projekt, nicht von Home Assistant oder der Open Home Foundation.",
+    notice: "Impressum",
+    privacy: "Datenschutz",
     belongs: "Diese Seite gehört zur",
     family: "Basis-App-Familie",
     licence: "Lizenz: Apache-2.0",
@@ -150,6 +163,8 @@ export const texts = {
       "A 64-bit device, such as Home Assistant Green, Raspberry Pi 4 or 5, or a mini PC.",
     ],
     foot: "An independent project, not by Home Assistant or the Open Home Foundation.",
+    notice: "Legal notice",
+    privacy: "Privacy policy",
     belongs: "This page belongs to the",
     family: "basis-app family",
     licence: "Licence: Apache-2.0",

@@ -10,7 +10,7 @@ import { copyFileSync, cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs"
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readApps } from "../lib/apps.mjs";
-import { addLink, apps, repository, support, texts } from "./content.mjs";
+import { addLink, apps, legal, repository, support, texts } from "./content.mjs";
 
 const at = (path) => fileURLToPath(new URL(path, import.meta.url));
 
@@ -95,8 +95,12 @@ export function page(lang, here) {
 <footer class="ba-site-footer"><div class="ba-site-wrap">
   <p>${escape(t.foot)}</p>
   <p class="family">${escape(t.belongs)} <a href="https://basis-app.de/${lang === "de" ? "" : "en/"}">${escape(t.family)}</a>.</p>
-  <p><a href="${repository}/blob/main/LICENSE">${escape(t.licence)}</a></p>
-  <p><a href="${support}">${escape(t.support)}</a></p>
+  <ul>
+    <li><a href="${repository}/blob/main/LICENSE">${escape(t.licence)}</a></li>
+    <li><a href="${support}">${escape(t.support)}</a></li>
+    <li><a href="${legal.notice[lang]}">${escape(t.notice)}</a></li>
+    <li><a href="${legal.privacy[lang]}">${escape(t.privacy)}</a></li>
+  </ul>
 </div></footer>
 </body>
 </html>

@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { readApps } from "../lib/apps.mjs";
 import { build, page } from "./build.mjs";
-import { apps, texts } from "./content.mjs";
+import { apps, legal, texts } from "./content.mjs";
 
 const languages = ["de", "en"];
 
@@ -29,6 +29,14 @@ test("only an app with a config.yaml is offered", () => {
     assert.equal(one.split("app__state--ready").length, 2);
     assert.ok(one.includes(texts[lang].ready("1.2.3")));
     assert.ok(!one.includes(texts[lang].none));
+  }
+});
+
+test("the footer leads to legal notice and privacy policy in the language of the page", () => {
+  for (const lang of languages) {
+    const footer = page(lang, []).split("<footer")[1];
+    for (const { [lang]: address } of Object.values(legal))
+      assert.ok(footer.includes(`href="${address}"`), address);
   }
 });
 
