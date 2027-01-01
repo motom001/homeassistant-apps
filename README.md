@@ -2,6 +2,8 @@
 
 **English** · [Deutsch](README.de.md)
 
+[![Support the project](https://img.shields.io/badge/Support-GitHub_Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/motom001)
+
 One address for Home Assistant that brings all apps of the [basis-app](https://github.com/motom001/basis-app) family.
 
 **Status:** just started. There is no app to install yet; which one comes next and what is missing is on the [page of this repository](https://homeassistant.basis-app.de/en/).

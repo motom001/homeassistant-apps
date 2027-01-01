@@ -10,7 +10,7 @@ import { copyFileSync, cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs"
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readApps } from "../lib/apps.mjs";
-import { addLink, apps, repository, texts } from "./content.mjs";
+import { addLink, apps, repository, support, texts } from "./content.mjs";
 
 const at = (path) => fileURLToPath(new URL(path, import.meta.url));
 
@@ -96,6 +96,7 @@ export function page(lang, here) {
   <p>${escape(t.foot)}</p>
   <p><a href="https://motom001.github.io/basis-app/${lang === "de" ? "" : "en/"}">${escape(t.family)}</a></p>
   <p><a href="${repository}/blob/main/LICENSE">${escape(t.licence)}</a></p>
+  <p><a href="${support}">${escape(t.support)}</a></p>
 </div></footer>
 </body>
 </html>
