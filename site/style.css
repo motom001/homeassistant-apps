@@ -110,3 +110,9 @@
   border: 1px solid var(--ba-line);
   border-radius: var(--ba-radius);
 }
+
+/* A link inside a sentence: as large as the words around it, and underlined. */
+.ba-site .ba-site-footer .family a {
+  font-size: inherit;
+  text-decoration: underline;
+}
