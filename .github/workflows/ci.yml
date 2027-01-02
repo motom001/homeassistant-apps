@@ -19,7 +19,7 @@ concurrency:
 jobs:
   ci:
     name: CI
-    uses: motom001/basis-app/.github/workflows/node-ci.yml@b0434ea1cb411a6798bfffce806247071c838923 # workflows/v2.1.0
+    uses: motom001/basis-app/.github/workflows/node-ci.yml@c1abd354b02aa76e94cb71b7cd77eda4a1aa9a0e # workflows/v2.4.0
     with:
       checks-on-draft: false
       # Starts every app the way Home Assistant does (lib/try.mjs). README and DOCS of an app count as docs.
