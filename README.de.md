@@ -2,9 +2,12 @@
 
 [English](README.md) · **Deutsch**
 
+[![Lizenz](https://img.shields.io/badge/Lizenz-Apache--2.0-blue)](LICENSE)
 [![Projekt unterstützen](https://img.shields.io/badge/Unterst%C3%BCtzen-GitHub_Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/motom001)
 
 Eine Adresse für Home Assistant, die alle Apps der [basis-app](https://github.com/motom001/basis-app)-Familie mitbringt.
+
+Die Apps, und wie du sie hinzufügst: **[homeassistant.basis-app.de](https://homeassistant.basis-app.de/)**. Hier ist der technische Teil.
 
 **Stand:** gerade begonnen. Noch gibt es keine App zum Installieren; welche als nächste kommt und was fehlt, steht auf der [Seite dieses Repositories](https://homeassistant.basis-app.de/).
 
