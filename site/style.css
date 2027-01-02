@@ -1,4 +1,8 @@
 /* The page of homeassistant-apps, after tokens.css and web.css of @basis-app/ui. */
+html {
+  scroll-padding-top: 124px;
+}
+
 .ba-site p {
   margin: 0;
 }
@@ -12,10 +16,6 @@
 .ba-site-title,
 .ba-site-h2 {
   text-wrap: balance;
-}
-
-.ba-site-header__end {
-  margin-left: auto;
 }
 
 .ba-site-split--top {
@@ -111,8 +111,9 @@
   border-radius: var(--ba-radius);
 }
 
-/* A link inside a sentence: as large as the words around it, and underlined. */
-.ba-site .ba-site-footer .family a {
-  font-size: inherit;
-  text-decoration: underline;
+@media (max-width: 860px) {
+  /* The header scrolls away here. */
+  html {
+    scroll-padding-top: 16px;
+  }
 }
